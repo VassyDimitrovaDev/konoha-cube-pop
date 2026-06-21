@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konoha Cube Pop: Ultimate Edition 💣</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Konoha Cube Pop 💣🍥</h1>
+        <p class="game-subtitle">Blast matching cubes! Clear 5+ to trigger a Shuriken Bomb 💥</p>
+
+        <!-- Live Scoreboard with High Score -->
+        <div class="score-board">
+            <div>Score: <span id="game-score">0</span></div>
+            <div>Best: <span id="high-score">0</span></div>
+        </div>
+
+        <!-- Neon Pulse Timer Progress Bar -->
+        <div class="timer-container">
+            <div id="timer-bar"></div>
+        </div>
+        <div class="time-text">Time Left: <span id="time-counter">60</span>s</div>
+
+        <!-- THE MAIN GAME BOARD MATRIX -->
+        <div id="grid-board"></div>
+
+        <!-- Controls -->
+        <div class="control-zone">
+            <button id="reset-board-btn">Shuffle Board 🔄</button>
+        </div>
+
+        <!-- Game Over Overlay Screen -->
+        <div id="game-over-screen" class="hidden-view">
+            <h2>TIME'S UP! ⏳</h2>
+            <p>Your ninja mission is complete.</p>
+            <div class="final-score-box">Final Score: <span id="final-score">0</span></div>
+            <button id="play-again-btn">Restart Mission 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
